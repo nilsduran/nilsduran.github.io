@@ -31,7 +31,7 @@ permalink: /
       <div style="margin-left: 1rem; margin-top: 0.5rem; line-height: 1.8;">
         • 🧠 <strong>Artificial Intelligence & Neuroscience:</strong> Developing foundational brain decoding pipelines (EEG) with Spatio-Temporal GNNs, Transformers, and LoRA.<br>
         • 🤖 <strong>Agentic Systems & LLMs:</strong> Designing multi-expert architectures (LangGraph) and clinical question-answering evaluation (MedQA).<br>
-        • ⚡ <strong>High-Performance Computing:</strong> Distributed model training on the MareNostrum 5 supercomputer with Slurm and PyTorch.<br>
+        • ⚡ <strong>High-Performance Computing:</strong> CNN training on the MareNostrum 5 supercomputer with Slurm and TensorFlow/Keras.<br>
         • 💻 <strong>Full-Stack & Quality:</strong> Building real-world applications like <a href="https://vegantools.org" target="_blank" rel="noopener">Vegan Tools</a> and engineering automated testing frameworks in Java at Werfen.<br>
         • ♟️ Outside of engineering: competitive chess, tennis, books, and Barça <img src="/images/misc/escut-barça.png" alt="Barça Logo" style="width: 22px; height: 22px; vertical-align: middle;">.
       </div>

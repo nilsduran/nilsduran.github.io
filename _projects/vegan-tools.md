@@ -2,30 +2,32 @@
 layout: project
 priority: 2
 title: Vegan Tools
-subtitle: Production Full-Stack Web Platform Providing AI-Powered Assistance for Everyday Plant-Based Living
-category: "Production Full-Stack & Applied AI"
+subtitle: Full-Stack Web App Providing AI-Powered Assistance for Everyday Plant-Based Living
+category: "Full-Stack & Applied AI"
 hero_color_1: "#065f46"
 hero_color_2: "#0f172a"
 image_format: png
 date: 2026-09-08
 date_display: "September 2026"
-duration: "Live in Production"
+duration: "Live"
 team_size: 1
 technologies:
   - TypeScript
-  - React / Next.js
-  - Python / FastAPI
-  - Multi-Modal Vision & OCR
-  - Structured LLM Outputs
-  - Cloudflare & Vercel
+  - React 19 / Vite
+  - Fastify (Node.js)
+  - Supabase
+  - Gemini (menu OCR & recipe veganizer)
+  - Open Food Facts
+  - Leaflet / OpenStreetMap
+  - Vitest & Playwright
 demo_url: "https://vegantools.org"
 github_url: "https://github.com/nilsduran/Vegan-Tools"
-index_description: "A production-grade web platform featuring an Ingredient Checker, Menu OCR Interpreter, and Recipe Veganizer built with Next.js and multi-modal AI."
+index_description: "A bilingual (Catalan/English) PWA with an Ingredient Checker, Menu OCR Interpreter, Recipe Veganizer and restaurant map, built with React, Fastify, Supabase and Gemini."
 ---
 
 ## Overview
 
-**Vegan Tools** ([vegantools.org](https://vegantools.org)) is a deployed, production web application engineered to eliminate everyday friction for vegans, vegetarians, and consumers with dietary restrictions navigating a non-vegan world.
+**Vegan Tools** ([vegantools.org](https://vegantools.org)) is a deployed web application engineered to eliminate everyday friction for vegans, vegetarians, and consumers with dietary restrictions navigating a non-vegan world.
 
 Rather than generic conversational interfaces, Vegan Tools provides **specialized, high-speed utilities** powered by client-side caching, vision-language APIs, strict JSON schema validation, and verified biochemical food additive databases.
 
@@ -71,7 +73,7 @@ Unlike naive keyword replacements, the recipe engine understands the physical ro
 
 ## Technical Architecture & Engineering Highlights
 
-- **Modern Frontend Stack:** Built with Next.js, React, and TypeScript, optimized for sub-second page loads, progressive web app (PWA) offline capabilities, and mobile-first responsive interactions.
-- **Vision & Multi-Modal Processing:** Integrates camera capture and multi-lingual OCR pipelines to parse physical food menus and packaging directly in the browser.
+- **Full-Stack TypeScript Monorepo:** React 19 + Vite PWA frontend, Fastify REST API, a shared domain package with Zod schemas, and Supabase for persistence and authentication. Bilingual interface (Catalan and English).
+- **Vision & OCR:** Camera and file uploads of menus and product labels are parsed with Gemini, and barcodes are looked up through Open Food Facts.
 - **Strict Schema Enforcement:** Backend LLM pipelines enforce deterministic JSON schemas with fallback deterministic rule engines, eliminating hallucinated safety claims on allergens and ingredients.
-- **Global Edge Deployment:** Served globally across CDN edge nodes with optimized asset compression for minimal latency on mobile cellular connections.
+- **Quality & Delivery:** Unit tests with Vitest, end-to-end tests with Playwright, and a CI pipeline that runs typecheck, tests, audits and the production build. The site is served behind Cloudflare.

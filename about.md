@@ -25,9 +25,9 @@ Outside of research and engineering, I enjoy reading, playing tennis, and compet
 
 I focus on architecting reliable, high-performance computing and machine learning systems:
 - **Agentic AI & LLMs:** Multi-agent architectures (LangGraph), LoRA fine-tuning, and clinical reasoning evaluation on MedQA benchmarks.
-- **Deep Learning & HPC:** Distributed Transformer vision training on the MareNostrum 5 supercomputer (BSC).
+- **Deep Learning & HPC:** CNN image classification trained on the MareNostrum 5 supercomputer (BSC) through Slurm, plus YOLOv8 object detection.
 - **Computational Neuroscience:** Decoding perceptual conscious states from multi-channel EEG signals using Spatio-Temporal Graph Neural Networks (ST-GNN) and Foundation Models (LaBraM).
-- **Software Quality & Automation:** Enterprise automated testing suites (Java) in regulated in-vitro medical diagnostics at Werfen, graph analytics at Sparsity Technologies, and full-stack product development with [Vegan Tools](https://vegantools.org).
+- **Software Quality & Automation:** Enterprise automated testing suites (Java) in regulated in vitro medical diagnostics at Werfen, web-scraping and graph data preparation at Sparsity Technologies, and full-stack product development with [Vegan Tools](https://vegantools.org).
 
 ### Education
 
@@ -36,14 +36,14 @@ I focus on architecting reliable, high-performance computing and machine learnin
 - **BSc in Artificial Intelligence** — *Universitat Politècnica de Catalunya (UPC)* (2022 – 2026)
   - *Bachelor Thesis (TFG):* "Decoding Perceptual Consciousness via Computational Neuroscience and Deep Learning".
 - **Academic Exchange (Erasmus+)** — *Karlsruhe Institute of Technology (KIT)*, Germany (Oct 2025 – Mar 2026)
-  - Advanced coursework in high-performance algorithms, distributed computing, and systems engineering. Certified German C1 level.
+  - Coursework in Advanced Bayesian Data Analysis, Autonomous Learning for Intelligent Robot Perception, and Economics & Behavior. German C1.
 
 ### Industry & Applied Research
 
 - **Werfen** — *Software Tester Intern (Beacon Project)* (June 2026 – Present)
   - Engineering fullstack automated test suites in Java (API & FormUI) for in-vitro diagnostic (IVD) clinical laboratory software on the Beacon Project. Managing requirements traceability and verification with Jama Connect, and developing automation scripts to accelerate QA cycles under ISO 13485 regulations.
 - **Sparsity Technologies** — *Data Engineering Intern* (Fall 2025)
-  - Automated graph data extraction and ingestion pipelines, executed complex graph queries for competitor intelligence, and applied statistical text analysis.
+  - Built web-scraping pipelines (Selenium, LLM-assisted extraction) and structured the extracted entities and relations as a graph dataset to prepare graph neural network experiments.
 - **Telefónica Innovación Digital** — *Applied AI Research Collaboration* (Spring 2025)
   - Co-developed SinergIA: an agentic multi-expert system with LangGraph boosting baseline Gemini accuracy on MedQA by +3% via diversity modeling and LoRA fine-tuning.
 

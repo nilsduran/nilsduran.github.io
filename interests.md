@@ -17,11 +17,11 @@ permalink: /interests/
 </div>
 </a></div>
 <!-- Última pel·lícula vista -->
-<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/the-hunger-games-sunrise-on-the-reaping/" rel="noopener" target="_blank">
-<img alt="The Hunger Games: Sunrise on the Reaping (2026)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-500-0-750-crop.jpg?v=91001efc76"/>
+<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/palm-springs-2020/" rel="noopener" target="_blank">
+<img alt="Palm Springs (2020)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/5/1/5/4/6/7/515467-palm-springs-0-500-0-750-crop.jpg?v=d3df94888b"/>
 <div class="interest-overlay">
-<div class="interest-title recent-movie-title">The Hunger Games: Sunrise on the Reaping (2026)</div>
-<div class="interest-subtitle recent-movie-director">★★★★★</div>
+<div class="interest-title recent-movie-title">Palm Springs (2020)</div>
+<div class="interest-subtitle recent-movie-director">★★★★</div>
 </div>
 </a></div>
 <!-- Última cançó escoltada -->

@@ -9,19 +9,19 @@ permalink: /interests/
 <h2>🔥 Recent Activity</h2>
 <div class="interest-grid">
 <!-- Últim llibre llegit -->
-<div class="interest-item" id="recent-book"><a class="interest-link" href="https://app.thestorygraph.com/books/ea859dce-4ff3-4267-b996-afb90856b62d" rel="noopener" target="_blank">
-<img alt="Sedició a la Granja" class="recent-book-cover" onerror="this.src='/images/interests/recent/book.jpg'" src="https://cdn.thestorygraph.com/qe0zlwj44vhr4k4vuy9ipyocoqpw"/>
+<div class="interest-item" id="recent-book"><a class="interest-link" href="https://app.thestorygraph.com/books/4bb4b47c-1148-4693-8b17-df09c341926f" rel="noopener" target="_blank">
+<img alt="James" class="recent-book-cover" onerror="this.src='/images/interests/recent/book.jpg'" src="https://cdn.thestorygraph.com/v99s6bwqg214g0b98y3a8ega8qqr"/>
 <div class="interest-overlay">
-<div class="interest-title recent-book-title">Sedició a la Granja</div>
-<div class="interest-subtitle recent-book-author">Lluís Freixes Carbonell</div>
+<div class="interest-title recent-book-title">James</div>
+<div class="interest-subtitle recent-book-author">Percival Everett</div>
 </div>
 </a></div>
 <!-- Última pel·lícula vista -->
-<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/palm-springs-2020/" rel="noopener" target="_blank">
-<img alt="Palm Springs (2020)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/5/1/5/4/6/7/515467-palm-springs-0-500-0-750-crop.jpg?v=d3df94888b"/>
+<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/titanic-1997/" rel="noopener" target="_blank">
+<img alt="Titanic (1997)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/5/1/5/2/4/51524-titanic-0-500-0-750-crop.jpg?v=7517ea94ce"/>
 <div class="interest-overlay">
-<div class="interest-title recent-movie-title">Palm Springs (2020)</div>
-<div class="interest-subtitle recent-movie-director">★★★★</div>
+<div class="interest-title recent-movie-title">Titanic (1997)</div>
+<div class="interest-subtitle recent-movie-director">★★★★½</div>
 </div>
 </a></div>
 <!-- Última cançó escoltada -->

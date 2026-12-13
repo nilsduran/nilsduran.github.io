@@ -17,11 +17,11 @@ permalink: /interests/
 </div>
 </a></div>
 <!-- Última pel·lícula vista -->
-<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/titanic-1997/" rel="noopener" target="_blank">
-<img alt="Titanic (1997)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/5/1/5/2/4/51524-titanic-0-500-0-750-crop.jpg?v=7517ea94ce"/>
+<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/bad-day-2026-1/" rel="noopener" target="_blank">
+<img alt="Bad Day (2026)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/1/3/9/1/3/0/3/1391303-bad-day-2026-1-0-500-0-750-crop.jpg?v=823797ae4f"/>
 <div class="interest-overlay">
-<div class="interest-title recent-movie-title">Titanic (1997)</div>
-<div class="interest-subtitle recent-movie-director">★★★★½</div>
+<div class="interest-title recent-movie-title">Bad Day (2026)</div>
+<div class="interest-subtitle recent-movie-director">★★★</div>
 </div>
 </a></div>
 <!-- Última cançó escoltada -->

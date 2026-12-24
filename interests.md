@@ -17,11 +17,11 @@ permalink: /interests/
 </div>
 </a></div>
 <!-- Última pel·lícula vista -->
-<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/richard-jewell/" rel="noopener" target="_blank">
-<img alt="Richard Jewell (2019)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/2/1/8/2/5/4/218254-richard-jewell-0-500-0-750-crop.jpg?v=dc2dc48c7b"/>
+<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/the-accountant-2016/" rel="noopener" target="_blank">
+<img alt="The Accountant (2016)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/2/2/9/9/8/1/229981-the-accountant-0-500-0-750-crop.jpg?v=d3dd619627"/>
 <div class="interest-overlay">
-<div class="interest-title recent-movie-title">Richard Jewell (2019)</div>
-<div class="interest-subtitle recent-movie-director">★★★½</div>
+<div class="interest-title recent-movie-title">The Accountant (2016)</div>
+<div class="interest-subtitle recent-movie-director">★★★</div>
 </div>
 </a></div>
 <!-- Última cançó escoltada -->

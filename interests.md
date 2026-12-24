@@ -17,11 +17,11 @@ permalink: /interests/
 </div>
 </a></div>
 <!-- Última pel·lícula vista -->
-<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/i-love-boosters/" rel="noopener" target="_blank">
-<img alt="I Love Boosters (2026)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/1/1/1/0/8/1/0/1110810-i-love-boosters-0-500-0-750-crop.jpg?v=a760551168"/>
+<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/richard-jewell/" rel="noopener" target="_blank">
+<img alt="Richard Jewell (2019)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/2/1/8/2/5/4/218254-richard-jewell-0-500-0-750-crop.jpg?v=dc2dc48c7b"/>
 <div class="interest-overlay">
-<div class="interest-title recent-movie-title">I Love Boosters (2026)</div>
-<div class="interest-subtitle recent-movie-director">★★★</div>
+<div class="interest-title recent-movie-title">Richard Jewell (2019)</div>
+<div class="interest-subtitle recent-movie-director">★★★½</div>
 </div>
 </a></div>
 <!-- Última cançó escoltada -->

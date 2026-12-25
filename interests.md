@@ -17,10 +17,10 @@ permalink: /interests/
 </div>
 </a></div>
 <!-- Última pel·lícula vista -->
-<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/the-accountant-2016/" rel="noopener" target="_blank">
-<img alt="The Accountant (2016)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/2/2/9/9/8/1/229981-the-accountant-0-500-0-750-crop.jpg?v=d3dd619627"/>
+<div class="interest-item" id="recent-movie"><a class="interest-link" href="https://letterboxd.com/tique_011/film/dinner-for-schmucks/" rel="noopener" target="_blank">
+<img alt="Dinner for Schmucks (2010)" class="recent-movie-poster" onerror="this.src='/images/interests/recent/movie.jpg'" src="https://a.ltrbxd.com/resized/film-poster/2/5/8/3/9/25839-dinner-for-schmucks-0-500-0-750-crop.jpg?v=4ac1221a20"/>
 <div class="interest-overlay">
-<div class="interest-title recent-movie-title">The Accountant (2016)</div>
+<div class="interest-title recent-movie-title">Dinner for Schmucks (2010)</div>
 <div class="interest-subtitle recent-movie-director">★★★</div>
 </div>
 </a></div>
